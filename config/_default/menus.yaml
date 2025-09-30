@@ -1,0 +1,20 @@
+hide_download: true
+hide_download_original: null
+leftnav:
+- identifier: e8dd7c75-1b21-c7e3-921c-473c3520ea3b
+  name: Syllabus and Calendar
+  pageRef: /pages/syllabus-and-calendar
+  weight: 10
+- identifier: 0a69728e-1703-dead-2a9d-7ec67002158e
+  name: Readings
+  pageRef: /pages/readings/
+  weight: 20
+- identifier: ec17ce96-dbcd-bca4-0edf-e5343a42bf62
+  name: Readings Questions
+  pageRef: /pages/readings/readings-questions
+  parent: 0a69728e-1703-dead-2a9d-7ec67002158e
+  weight: 30
+- identifier: e461b161-8680-516f-7896-4e671a366938
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 40

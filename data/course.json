@@ -1,0 +1,59 @@
+{
+  "term": "Spring",
+  "year": "2020",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Philosophy",
+      "Epistemology"
+    ],
+    [
+      "Humanities",
+      "Philosophy",
+      "Metaphysics"
+    ],
+    [
+      "Humanities",
+      "Philosophy",
+      "Philosophy of Language"
+    ],
+    [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy"
+    ]
+  ],
+  "legacy_uid": "ca0334e5-ba53-0ca4-78c7-6d793ef9c709",
+  "instructors": {
+    "content": [
+      "2581e92b-4c42-9c65-dc0f-b1bd4dd81cf0",
+      "72182546-eb92-5b4c-7bec-ba657c23ae7d"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "f5135187-ff20-018a-522c-fac744c8a83d",
+    "website": "24-401-proseminar-in-philosophy-ii-spring-2020"
+  },
+  "course_title": "Proseminar in Philosophy II",
+  "hide_download": true,
+  "course_description": "This course is an advanced study of the basic problems of philosophy and is intended for first-year graduate students in philosophy.\u00a0It is an intensive seminar on selected highlights of analytic philosophy from roughly 1960 to the present. The seminar is divided into five sections: Language, Metaphysics, Mind, Epistemology, and Moral/Political Philosophy.\n",
+  "department_numbers": [
+    "24"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "24.401",
+  "course_image_thumbnail": {
+    "content": "18a8b9b4-0d10-7e95-5752-3c3fa5b4609d",
+    "website": "24-401-proseminar-in-philosophy-ii-spring-2020"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "907967f7-f224-4b33-abc2-c9ad4f47ccfb",
+  "site_short_id": "24.401-spring-2020",
+  "site_url_path": "courses/24-401-proseminar-in-philosophy-ii-spring-2020",
+  "title": "Course Metadata"
+}
